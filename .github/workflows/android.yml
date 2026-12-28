@@ -33,6 +33,6 @@ jobs:
       uses: softprops/action-gh-release@v1
       with:
         tag_name: rel
-        name: Mojo ZINK Plugin
+        name: Mojo MobileGlues Plugin
         files: |
           MJZinkPlugin-debug.apk
