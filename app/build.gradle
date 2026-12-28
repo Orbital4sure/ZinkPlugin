@@ -6,7 +6,7 @@ android {
     namespace 'git.mojo.zink'
     compileSdk 34
     defaultConfig {
-        applicationId "git.mojo.zink"
+        applicationId "git.orbital.mg"
         minSdk 29
         targetSdk 34
         versionCode 2
